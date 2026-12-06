@@ -1,5 +1,7 @@
 # Splinewright 0.2.0
 
+[← Back to Aisjam's Blender Tools](https://github.com/Aisjam/Blender)
+
 A rule-based procedural modelling add-on for Blender. Assemble modular meshes along splines and across two-dimensional grids using automatic segment fitting, corner-aware alignment, pattern variation and optional curve deformation.
 
 ![Splinewright demonstration](docs/preview.jpg)
@@ -132,3 +134,18 @@ blender -b --factory-startup --python-exit-code 1 --python splinewright/tests/sm
 Tests cover five fitting modes, deformation, alternating and random roles, multiple and
 closed splines, corner/interval overlays, empty source geometry, horizontal and vertical
 grids, and single-cell grids. Version 0.2 also tests exact 90° corners, independently stretched unequal spans, projected or manual corner clearances, corner orientation, endpoint-only caps, cyclic corners and optional heading snapping.
+
+---
+
+## Support & Connect
+
+If you find this tool useful, consider giving the repository a ⭐ on GitHub. It helps others discover the project and supports the continued development of free creative tools.
+
+- [Website](https://aisjam.com.au/)
+- [GitHub](https://github.com/Aisjam)
+- [YouTube — Aisjam](https://www.youtube.com/@Aisjam)
+- [YouTube — Aisjam 3D](https://www.youtube.com/@aisjam3D)
+- [YouTube — Aisjam Immersive](https://www.youtube.com/@AisjamImmersive)
+- [Explore more Blender tools](https://github.com/Aisjam/Blender)
+
+Created by [Aisjam](https://aisjam.com.au/)
